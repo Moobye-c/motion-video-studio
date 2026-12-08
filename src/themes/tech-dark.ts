@@ -1,0 +1,40 @@
+import type { MotionTheme } from './types.js';
+
+export const techDarkTheme: MotionTheme = {
+  id: 'tech-dark',
+  name: 'Tech Dark (科技深色)',
+  colors: {
+    bgPrimary: '#0B1020',
+    bgSecondary: '#111932',
+    bgGradient: 'radial-gradient(circle at 50% 35%, #172347 0%, #0B1020 62%, #070A14 100%)',
+    surface: '#131C36',
+    surfaceElevated: '#1A2648',
+    border: '#2B3D6B',
+    borderStrong: '#5B8CFF',
+    textPrimary: '#F1F5FF',
+    textSecondary: '#BAC7E6',
+    textMuted: '#7E8FB8',
+    accent: '#38BDF8',
+    accentSoft: 'rgba(56, 189, 248, 0.16)',
+    secondary: '#818CF8',
+    success: '#34D399',
+    warning: '#FBBF24',
+    danger: '#F87171',
+    gridLine: 'rgba(91, 140, 255, 0.10)',
+    shadow: '0 22px 48px rgba(2, 6, 23, 0.55)',
+  },
+  fonts: {
+    heading: '"Segoe UI", "Microsoft YaHei", sans-serif',
+    body: '"Segoe UI", "Microsoft YaHei", sans-serif',
+    mono: '"JetBrains Mono", Consolas, monospace',
+  },
+  radius: { card: 16, pill: 999, badge: 8 },
+  three: {
+    clearColor: '#0B1020',
+    ambientIntensity: 0.65,
+    keyLightColor: '#E0F2FE',
+    rimLightColor: '#38BDF8',
+    plateMetalness: 0.28,
+    plateRoughness: 0.35,
+  },
+};

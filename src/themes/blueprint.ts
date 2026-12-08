@@ -1,0 +1,40 @@
+import type { MotionTheme } from './types.js';
+
+export const blueprintTheme: MotionTheme = {
+  id: 'blueprint',
+  name: 'Blueprint (工程蓝图)',
+  colors: {
+    bgPrimary: '#0A244D',
+    bgSecondary: '#0E3166',
+    bgGradient: 'radial-gradient(circle at 50% 40%, #123D7A 0%, #0A244D 68%, #071936 100%)',
+    surface: '#0F3063',
+    surfaceElevated: '#153F80',
+    border: 'rgba(147, 197, 253, 0.45)',
+    borderStrong: '#93C5FD',
+    textPrimary: '#EFF6FF',
+    textSecondary: '#BFDBFE',
+    textMuted: '#93C5FD',
+    accent: '#FACC15',
+    accentSoft: 'rgba(250, 204, 21, 0.16)',
+    secondary: '#38BDF8',
+    success: '#4ADE80',
+    warning: '#FB923C',
+    danger: '#F87171',
+    gridLine: 'rgba(147, 197, 253, 0.16)',
+    shadow: '0 18px 40px rgba(4, 15, 36, 0.5)',
+  },
+  fonts: {
+    heading: '"Segoe UI", "Microsoft YaHei", sans-serif',
+    body: '"Segoe UI", "Microsoft YaHei", sans-serif',
+    mono: '"JetBrains Mono", Consolas, monospace',
+  },
+  radius: { card: 8, pill: 4, badge: 4 },
+  three: {
+    clearColor: '#0A244D',
+    ambientIntensity: 0.75,
+    keyLightColor: '#EFF6FF',
+    rimLightColor: '#FACC15',
+    plateMetalness: 0.2,
+    plateRoughness: 0.4,
+  },
+};

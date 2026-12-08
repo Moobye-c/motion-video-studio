@@ -1,0 +1,40 @@
+import type { MotionTheme } from './types.js';
+
+export const editorialPaperTheme: MotionTheme = {
+  id: 'editorial-paper',
+  name: 'Editorial Paper (暖纸手账)',
+  colors: {
+    bgPrimary: '#FBF7EE',
+    bgSecondary: '#F3EBD8',
+    bgGradient: 'radial-gradient(circle at 50% 42%, #FFFFFF 0%, #FDF7E4 68%, #F2E7CC 100%)',
+    surface: '#FFFFFF',
+    surfaceElevated: '#FFFDF8',
+    border: '#D9CEB8',
+    borderStrong: '#2C241B',
+    textPrimary: '#1F1A14',
+    textSecondary: '#4E4337',
+    textMuted: '#847664',
+    accent: '#D9532F',
+    accentSoft: 'rgba(217, 83, 47, 0.14)',
+    secondary: '#2B6CB0',
+    success: '#257A4B',
+    warning: '#C57B13',
+    danger: '#C83232',
+    gridLine: 'rgba(130, 115, 92, 0.12)',
+    shadow: '0 16px 38px rgba(44, 36, 27, 0.14)',
+  },
+  fonts: {
+    heading: '"Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif',
+    body: '"Segoe UI", "Microsoft YaHei", sans-serif',
+    mono: '"JetBrains Mono", Consolas, monospace',
+  },
+  radius: { card: 14, pill: 999, badge: 8 },
+  three: {
+    clearColor: '#FBF7EE',
+    ambientIntensity: 0.9,
+    keyLightColor: '#FFF8EB',
+    rimLightColor: '#D9532F',
+    plateMetalness: 0.08,
+    plateRoughness: 0.65,
+  },
+};

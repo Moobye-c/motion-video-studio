@@ -1,0 +1,40 @@
+import type { MotionTheme } from './types.js';
+
+export const cleanSaasTheme: MotionTheme = {
+  id: 'clean-saas',
+  name: 'Clean SaaS (现代产品)',
+  colors: {
+    bgPrimary: '#F7F9FC',
+    bgSecondary: '#EDF2F7',
+    bgGradient: 'linear-gradient(155deg, #FFFFFF 0%, #F4F7FB 55%, #E7EEF8 100%)',
+    surface: '#FFFFFF',
+    surfaceElevated: '#FFFFFF',
+    border: '#D6E0EC',
+    borderStrong: '#2563EB',
+    textPrimary: '#0F172A',
+    textSecondary: '#475569',
+    textMuted: '#64748B',
+    accent: '#2563EB',
+    accentSoft: 'rgba(37, 99, 235, 0.12)',
+    secondary: '#7C3AED',
+    success: '#16A34A',
+    warning: '#D97706',
+    danger: '#DC2626',
+    gridLine: 'rgba(37, 99, 235, 0.08)',
+    shadow: '0 18px 42px rgba(15, 23, 42, 0.10)',
+  },
+  fonts: {
+    heading: '"Segoe UI", "Microsoft YaHei", sans-serif',
+    body: '"Segoe UI", "Microsoft YaHei", sans-serif',
+    mono: '"JetBrains Mono", Consolas, monospace',
+  },
+  radius: { card: 14, pill: 999, badge: 8 },
+  three: {
+    clearColor: '#F4F7FB',
+    ambientIntensity: 0.95,
+    keyLightColor: '#FFFFFF',
+    rimLightColor: '#2563EB',
+    plateMetalness: 0.12,
+    plateRoughness: 0.45,
+  },
+};

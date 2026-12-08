@@ -1,0 +1,31 @@
+{
+  "name": "motion-video-studio",
+  "description": "Multi-agent orchestration workflows for producing and reworking code-driven motion graphics episodes.",
+  "workflows": [
+    {
+      "id": "produce-episode",
+      "entry": "workflows/produce_episode.py",
+      "args": {
+        "type": "object",
+        "required": ["episodeDir"],
+        "properties": {
+          "episodeDir": { "type": "string", "description": "Path to episode folder containing episode.json, storyboard.json, design.json" },
+          "maxRetries": { "type": "integer", "default": 2, "description": "Max self-healing retries per segment when media gates fail" }
+        }
+      }
+    },
+    {
+      "id": "rework-segment",
+      "entry": "workflows/rework_segment.py",
+      "args": {
+        "type": "object",
+        "required": ["episodeDir", "ticketPath"],
+        "properties": {
+          "episodeDir": { "type": "string" },
+          "ticketPath": { "type": "string", "description": "Path to rework-ticket.json exported from Review Studio" },
+          "prevVideoPath": { "type": "string", "description": "Optional previous render MP4 for A/B comparison and closed-GOP patch" }
+        }
+      }
+    }
+  ]
+}

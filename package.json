@@ -1,0 +1,39 @@
+{
+  "name": "motion-video-studio",
+  "version": "1.0.0",
+  "description": "Code-driven AI motion graphics & explainer video studio built on Table-VideoSOP with Remotion, Three.js, Zod schemas, automated media gates, Interactive Review Studio, and multi-agent orchestration.",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "motion-cli": "./src/cli/index.ts"
+  },
+  "scripts": {
+    "mv": "tsx src/cli/index.ts",
+    "studio": "remotion studio src/remotion/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "test:upstream": "node --test scripts/tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^8.17.10",
+    "@remotion/bundler": "4.0.240",
+    "@remotion/cli": "4.0.240",
+    "@remotion/renderer": "4.0.240",
+    "@remotion/three": "4.0.240",
+    "ffmpeg-static": "^5.2.0",
+    "ffprobe-static": "^3.1.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.240",
+    "three": "^0.169.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@types/three": "^0.169.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

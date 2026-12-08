@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "theme": "tech-dark",
+  "typography": {
+    "headingFont": "Segoe UI, Microsoft YaHei, sans-serif",
+    "bodyFont": "Segoe UI, Microsoft YaHei, sans-serif",
+    "monoFont": "JetBrains Mono, Consolas, monospace"
+  },
+  "d1Policy": {
+    "forbidPureOpacityFade": true,
+    "allowedExceptions": []
+  },
+  "motionGates": {
+    "stillPixelDelta": 6,
+    "stillAreaPct": 0.5,
+    "stillRatioMax": 0.5,
+    "stillSegmentMaxSec": 2.0,
+    "stillReviewSec": 1.5,
+    "compHoldSec": 2.0,
+    "compShareMax": 0.2,
+    "compSegmentMaxSec": 4.0,
+    "cutKeptMax": 0.3,
+    "flickerMaxFrames": 2
+  },
+  "notes": "Demo episode demonstrating 2.5D causal pipeline, true Three.js 3D architectural stack, and code/chart diff evolution."
+}

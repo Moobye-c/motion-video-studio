@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "episodeId": "demo-studio",
+  "title": "Motion Video Studio 示范工程",
+  "stage": "S06",
+  "theme": "tech-dark",
+  "allowedVisualLayers": [
+    "mg",
+    "3d"
+  ],
+  "output": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30
+  },
+  "files": {
+    "design": "design.json",
+    "storyboard": "storyboard.json",
+    "subtitles": "subtitles.srt"
+  },
+  "segments": [
+    {
+      "id": "D01",
+      "status": "audited-pass",
+      "latestRenderPath": "renders/D01-v01/D01.mp4",
+      "latestAuditPath": "renders/D01-v01/audit/audit-report.json",
+      "renderVersion": 1
+    },
+    {
+      "id": "D02",
+      "status": "audited-pass",
+      "latestRenderPath": "renders/D02-v01/D02.mp4",
+      "latestAuditPath": "renders/D02-v01/audit/audit-report.json",
+      "renderVersion": 1
+    },
+    {
+      "id": "D03",
+      "status": "audited-pass",
+      "latestRenderPath": "renders/D03-v01/D03.mp4",
+      "latestAuditPath": "renders/D03-v01/audit/audit-report.json",
+      "renderVersion": 1
+    }
+  ],
+  "artifacts": {},
+  "approvals": [],
+  "updatedAt": "2026-12-08T01:59:52.206Z"
+}
